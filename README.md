@@ -1,0 +1,2 @@
+# CommandOutputComplexity
+ネットワーク機器のCLIコマンド出力の複雑度
